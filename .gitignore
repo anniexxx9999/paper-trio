@@ -1,0 +1,8 @@
+记录/
+印成册/
+*.pdf
+*.png
+*.tmp
+.env*
+.DS_Store
+__pycache__/
